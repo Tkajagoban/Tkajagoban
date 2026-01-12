@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi 👋,I'm Kajagoban
+💻 Full Stack Developer who enjoys building practical, clean, and user-friendly web applications while solving real-world problems.
 
-<!--
-**Tkajagoban/Tkajagoban** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 About Me
+- 🎓 Computer Science Graduate
+- 👨‍💼 Full Stack Developer Intern
+- 💻 Strong in Backend & Frontend Development
+- 🌱 Actively learning and improving modern full stack technologies
 
-Here are some ideas to get you started:
+## 🛠 Languages & Tools
+  <p>
+  <img src="https://skillicons.dev/icons?i=java,html,spring,css,js,ts,react,mysql,github,postman,windows,linux,python,vscode" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect With Me
+💼 LinkedIn: https://www.linkedin.com/in/tharmathurai-kajagoban-18b39b312
+
+📧 Email: tkajagoban19@gmail.com
+
+🐙 GitHub: https://github.com/Tkajagoban
