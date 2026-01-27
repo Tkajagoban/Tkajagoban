@@ -18,3 +18,7 @@
 📧 Email: tkajagoban19@gmail.com
 
 🐙 GitHub: https://github.com/Tkajagoban
+
+🌐 **Portfolio:** https://portfolio-goban.netlify.app/
+
+
